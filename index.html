@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Hashtag Cafe KPHB | Rooftop Cafe in Kukatpally, Hyderabad</title>
+    <meta name="description" content="Budget-friendly rooftop cafe in KPHB with board games, Instagrammable ambience, and multi-cuisine menu. Perfect for dates & hangouts. Open 11AM-11:30PM.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Sticky Info Bar -->
+    <div class="sticky-bar">
+        <div class="sticky-content">
+            <span><i class="fas fa-umbrella-beach"></i> Rooftop</span>
+            <span><i class="fas fa-dice"></i> Board Games</span>
+            <span><i class="fas fa-camera"></i> Insta-Friendly</span>
+            <span><i class="fas fa-wallet"></i> Budget-Friendly</span>
+            <a href="tel:+919876543210" class="call-btn">
+                <i class="fas fa-phone"></i> Call Now
+            </a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="location-tag">
+                        <i class="fas fa-map-marker-alt"></i> KPHB, KUKATPALLY
+                    </div>
+                    <h1 class="hero-title">#The Hashtag Cafe</h1>
+                    <h2 class="hero-subtitle">Symphony of flavours in a cozy rooftop cafe</h2>
+                    <p class="hero-tagline">One of the best cafes to hangout with friends & dates</p>
+                    
+                    <div class="hero-buttons">
+                        <a href="#menu" class="btn btn-primary">
+                            <i class="fas fa-utensils"></i> View Menu
+                        </a>
+                        <a href="#booking" class="btn btn-secondary">
+                            <i class="fas fa-calendar-check"></i> Book Table
+                        </a>
+                        <a href="#location" class="btn btn-outline">
+                            <i class="fas fa-directions"></i> Get Directions
+                        </a>
+                    </div>
+                    
+                    <div class="hero-highlights">
+                        <div class="highlight">
+                            <i class="fas fa-rupee-sign"></i>
+                            <span>₹600-700 for two</span>
+                        </div>
+                        <div class="highlight">
+                            <i class="fas fa-clock"></i>
+                            <span>11AM - 11:30PM</span>
+                        </div>
+                        <div class="highlight">
+                            <i class="fas fa-users"></i>
+                            <span>All days open</span>
+                        </div>
+                        <div class="highlight">
+                            <i class="fas fa-star"></i>
+                            <span>4.2/5 Rating</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="hashtag">#</span>
+                <span>TheHashtagCafe</span>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#ambience">Ambience</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#location">Visit Us</a></li>
+                <li><a href="#booking" class="nav-booking">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Experience Cards -->
+    <section class="experience-section" id="experience">
+        <div class="container">
+            <h2 class="section-title">What Makes Us Special</h2>
+            <p class="section-subtitle">Your perfect rooftop escape in Hyderabad</p>
+            
+            <div class="experience-cards">
+                <div class="exp-card">
+                    <div class="exp-icon">
+                        <i class="fas fa-umbrella-beach"></i>
+                    </div>
+                    <h3>Rooftop Vibes</h3>
+                    <p>Open-air seating with stunning city views. Perfect for evenings under the stars.</p>
+                </div>
+                
+                <div class="exp-card">
+                    <div class="exp-icon">
+                        <i class="fas fa-dice"></i>
+                    </div>
+                    <h3>Board Games</h3>
+                    <p>20+ games available. From Monopoly to Jenga, fun guaranteed for all groups.</p>
+                </div>
+                
+                <div class="exp-card">
+                    <div class="exp-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>Insta-Worthy</h3>
+                    <p>Specially designed corners for your perfect Instagram shots. #TheHashtagCafeKPHB</p>
+                </div>
+                
+                <div class="exp-card">
+                    <div class="exp-icon">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <h3>Budget Friendly</h3>
+                    <p>Delicious food that won't break the bank. Quality experience at great prices.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <h2 class="section-title">Our Popular Picks</h2>
+            <p class="section-subtitle">Must-try items loved by our customers</p>
+            
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="sizzler">🔥 Sizzlers</button>
+                <button class="filter-btn" data-filter="coffee">☕ Coffee</button>
+                <button class="filter-btn" data-filter="italian">🍝 Italian</button>
+                <button class="filter-btn" data-filter="mexican">🌮 Mexican</button>
+                <button class="filter-btn" data-filter="chinese">🥢 Chinese</button>
+            </div>
+            
+            <div class="menu-grid">
+                <!-- Menu items will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Ambience Gallery -->
+    <section class="gallery-section" id="ambience">
+        <div class="container">
+            <h2 class="section-title">Our Ambience</h2>
+            <p class="section-subtitle">Experience the vibe through these moments</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1516738901171-8eb4fc13bd20?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Rooftop View">
+                    <div class="gallery-overlay">
+                        <h3>Rooftop View</h3>
+                        <p>Evening cityscape</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Indoor Seating">
+                    <div class="gallery-overlay">
+                        <h3>Indoor Seating</h3>
+                        <p>Cozy & comfortable</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Board Games">
+                    <div class="gallery-overlay">
+                        <h3>Board Games</h3>
+                        <p>Fun for groups</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Food Spread">
+                    <div class="gallery-overlay">
+                        <h3>Food Spread</h3>
+                        <p>Delicious servings</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews-section" id="reviews">
+        <div class="container">
+            <div class="reviews-header">
+                <div class="rating-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <h3>4.2<span>/5</span></h3>
+                    <p>Overall Rating</p>
+                    <small>Based on 500+ reviews</small>
+                </div>
+                
+                <div class="reviews-title">
+                    <h2 class="section-title">What Our Guests Say</h2>
+                    <p class="section-subtitle">Real experiences from our customers</p>
+                </div>
+            </div>
+            
+            <div class="testimonial-carousel">
+                <div class="testimonial">
+                    <div class="testimonial-text">
+                        <p>"Perfect rooftop for evening dates! Affordable prices and amazing vibes. The sizzlers are a must-try!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>Priya Sharma</strong>
+                        <span>via Instagram</span>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-text">
+                        <p>"Board games + good coffee = perfect hangout spot with friends! We spent 4 hours and didn't even realize."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>Rohit Kumar</strong>
+                        <span>via Google</span>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-text">
+                        <p>"Great place for family evenings. Kids loved the games, we loved the view and food. Will definitely return!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>Anjali Patel</strong>
+                        <span>via Zomato</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="instagram-feed">
+                <h3><i class="fab fa-instagram"></i> Tag us on Instagram</h3>
+                <p>Share your moments with <strong>@thehashtagcafe_kphb</strong> & <strong>#TheHashtagCafeKPHB</strong></p>
+                <div class="insta-preview">
+                    <div class="insta-item">📸</div>
+                    <div class="insta-item">🥘</div>
+                    <div class="insta-item">🎲</div>
+                    <div class="insta-item">🌇</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact -->
+    <section class="location-section" id="location">
+        <div class="container">
+            <h2 class="section-title">Visit Us Today</h2>
+            
+            <div class="location-grid">
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <p>Google Maps Integration</p>
+                        <small>Interactive map will be embedded here</small>
+                    </div>
+                </div>
+                
+                <div class="contact-info">
+                    <div class="info-card">
+                        <h3><i class="fas fa-map-marker-alt"></i> Location</h3>
+                        <address>
+                            The Hashtag Cafe, KPHB 9th Phase,<br>
+                            Sarath Nagar, near Gokul Plots,<br>
+                            Vasanth Nagar, opposite Prajay Megapolis,<br>
+                            Kukatpally, Hyderabad.
+                        </address>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3><i class="fas fa-clock"></i> Timings</h3>
+                        <div class="timing-details">
+                            <div class="timing">
+                                <strong>Open Hours:</strong>
+                                <p>11:00 AM - 11:30 PM</p>
+                            </div>
+                            <div class="timing">
+                                <strong>Days:</strong>
+                                <p>All Days Open</p>
+                            </div>
+                            <div class="timing-note">
+                                <small><i class="fas fa-info-circle"></i> Timings may vary</small>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3><i class="fas fa-phone-alt"></i> Contact</h3>
+                        <div class="contact-buttons">
+                            <a href="tel:+919876543210" class="contact-btn">
+                                <i class="fas fa-phone"></i> Call Now
+                            </a>
+                            <a href="https://wa.me/919876543210" class="contact-btn whatsapp">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                            <a href="mailto:hello@hashtagcafekphb.com" class="contact-btn email">
+                                <i class="fas fa-envelope"></i> Email
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3><i class="fas fa-car"></i> Amenities</h3>
+                        <div class="amenities">
+                            <span><i class="fas fa-parking"></i> Free Parking</span>
+                            <span><i class="fas fa-credit-card"></i> Digital Payments</span>
+                            <span><i class="fas fa-wheelchair"></i> Wheelchair Access</span>
+                            <span><i class="fas fa-wifi"></i> Free WiFi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>#TheHashtagCafeKPHB</h3>
+                    <p>Your rooftop escape in Hyderabad</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-google"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-zomato"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-swiggy"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>         Quick Links</h4>
+                    <ul>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#ambience">Gallery</a></li>
+                        <li><a href="#booking">Book Table</a></li>
+                        <li><a href="#location">Visit Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-cuisines">
+                    <h4>Our Cuisines</h4>
+                    <div class="cuisine-tags">
+                        <span>Mexican</span>
+                        <span>Italian</span>
+                        <span>Chinese</span>
+                        <span>Continental</span>
+                        <span>Fast Food</span>
+                        <span>Sizzlers</span>
+                    </div>
+                </div>
+                
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Get updates on new menu items & offers</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 The Hashtag Cafe KPHB. All rights reserved.</p>
+                <div class="footer-extra">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Book a Table</h2>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <input type="text" placeholder="Full Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="Phone Number" required>
+                </div>
+                <div class="form-group">
+                    <input type="date" required>
+                </div>
+                <div class="form-group">
+                    <select required>
+                        <option value="">Select Time</option>
+                        <option>6:00 PM</option>
+                        <option>7:00 PM</option>
+                        <option>8:00 PM</option>
+                        <option>9:00 PM</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <select required>
+                        <option value="">Number of People</option>
+                        <option>1-2</option>
+                        <option>3-4</option>
+                        <option>5-6</option>
+                        <option>7+</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Confirm Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
